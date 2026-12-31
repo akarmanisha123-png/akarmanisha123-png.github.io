@@ -3,188 +3,252 @@
 <head>
 <meta charset="utf-8">
 <title>Manisha Akar portfolio</title>
-<meta name="claude:search" content="Portfolio of Manisha Akar, Senior .NET Developer in Jaipur. Covers projects, skills, work history, education and contact details. An illustrated page with a holiday villa above labelled software layers, in teal, white and coral. Also a personal website, online resume or CV.">
+<meta name="description" content="Manisha Akar, Senior .NET Developer in Jaipur, India. REST APIs and web applications for travel booking with C#, ASP.NET Core, Azure and SQL Server.">
+<meta name="claude:search" content="Portfolio of Manisha Akar, Senior .NET Developer in Jaipur. Visitors can try a small sample booking API demo that lights up a villa at night, then read projects, skills, experience and contact details. Dark teal page with coral and aqua accents. Also a personal website, online resume or CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Figtree:wght@400;600&display=swap">
+<meta name="theme-color" content="#04181d">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#071f26);--ink:light-dark(#0b2a33,#eaf6f5);--soft:light-dark(#48626a,#a9c4c8);--line:light-dark(#cddcdd,#24454e);--pool:light-dark(#d5f1ee,#0d343d);--link:light-dark(#b5331a,#ff9c85)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#04181d;--card:#0a262d;--line:#1b434c;--ink:#effaf8;--soft:#a5c3c6;--aqua:#6fe3d6;--coral:#ff7d61;--sand:#ffd79b;--mono:"JetBrains Mono",Consolas,monospace;--disp:Outfit,"Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,dl,dd{margin:0}
-h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.1;text-wrap:balance}
-h1{font-size:clamp(40px,6vw,52px)}h2{font-size:clamp(30px,4vw,38px);margin-bottom:32px}h3{font-size:21px}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--disp);line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(36px,5.5vw,64px);font-weight:600;letter-spacing:-.02em;margin-bottom:clamp(28px,4vw,48px)}
+h3{font-size:24px;font-weight:600}
 a{color:inherit}
-:focus-visible{outline:3px solid #ff6a4d;outline-offset:3px}
-.band{padding:clamp(48px,7vw,88px) max(5vw,16px)}
-.band>*,.top>*{max-width:1240px;margin-inline:auto}
+:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+section{max-width:calc(1280px + 2*max(4vw,16px));margin:auto;padding:clamp(64px,9vw,120px) max(4vw,16px) 0}
 .soft{color:var(--soft)}
 
-.top{background:#07414e;color:#fff;padding:0 max(5vw,16px)}
-nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:12px}
-nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}
-nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:24px 56px}
-.hero p{margin-top:20px;max-width:52ch}
-.hero .role{font:500 22px/1.3 Outfit,system-ui,sans-serif;margin-top:12px;color:#ffd9a0}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;border:2px solid #ff6a4d;background:#ff6a4d;color:#2a0b04;font:600 16px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{background:#ff846b;border-color:#ff846b}
-.btn.alt{background:none;border-color:#7fb4bb;color:#fff}.btn.alt:hover{background:#0d5463}
-figure{margin:0;border-radius:12px;overflow:hidden}
-figure svg{display:block;width:100%;height:auto}
-.layer{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:11px 20px;font-size:15px;line-height:1.4}
-.layer b{font-weight:600}
-.layer:nth-of-type(1){background:#f3c98b;color:#3a2106}.layer:nth-of-type(2){background:#e79a63;color:#331505}.layer:nth-of-type(3){background:#8e3f2e;color:#fff}
+nav{position:fixed;z-index:9;top:14px;left:50%;translate:-50%;display:flex;padding:5px;border:1px solid #ffffff24;border-radius:99px;background:#062229f5}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;text-decoration:none;font-size:15px;font-weight:600}
+nav a:hover{background:#ffffff1a}
 
-.lead{background:var(--pool)}
-.lead .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px)}
-.lead .grid h3{font-size:28px;margin-bottom:16px}
-.lead li{padding:14px 0;border-bottom:1px solid var(--line)}.lead ul{list-style:none;padding:0}.lead li:first-child{padding-top:0}
-.tech{margin-top:16px;font-size:15px}
-.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,5vw,72px);margin-top:56px}
-.more p{margin-top:8px;max-width:56ch}
+/* hero */
+.hero{position:relative;min-height:max(100svh,740px);display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:clamp(104px,15vh,150px) max(4vw,16px) 24px;overflow:hidden;isolation:isolate}
+.hero>*{width:100%;max-width:1280px;margin-inline:auto}
+.hero>svg{position:absolute;z-index:-1;inset:0;max-width:none;height:100%}
+h1{font-size:clamp(56px,9vw,124px);font-weight:700;letter-spacing:-.045em;line-height:.9}
+.role{font:500 clamp(20px,2.2vw,27px)/1.3 var(--disp);color:var(--sand);margin-top:22px}
+.intro{max-width:44ch;margin-top:14px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:99px;border:1px solid var(--coral);background:var(--coral);color:#2b0a02;font:600 16px Figtree,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;transition:translate .2s,background .2s}
+.btn:hover{translate:0 -2px;background:#ff9780}
+.btn.alt{background:#ffffff12;border-color:#ffffff4d;color:var(--ink)}.btn.alt:hover{background:#ffffff26}
 
-.rows>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:8px 32px;padding:18px 0;border-top:1px solid var(--line)}
-dt{font-weight:600}
-.job ul{padding-left:20px;margin-top:10px}.job li{margin-bottom:6px;max-width:68ch}
-.study{background:var(--pool)}
-.study .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(24px,5vw,72px)}
-.study p{margin-top:6px}.study h2{margin-bottom:20px}.study h3{margin-top:22px}
-.end{background:#07414e;color:#fff}
-.end h2{margin-bottom:12px}.mail{font:500 clamp(20px,4vw,30px) Outfit,system-ui,sans-serif;margin-top:24px;overflow-wrap:anywhere}
-@media(max-width:760px){
-.hero,.lead .grid,.more,.study .grid,.rows>div{grid-template-columns:minmax(0,1fr)}
-.hero{padding-block:16px 40px}.layer{padding:11px 16px}
+.api{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.1fr);gap:8px 28px;align-items:center;padding:16px 20px;border:1px solid #ffffff2b;border-radius:22px;background:#05202ae0;backdrop-filter:blur(16px)}
+.tabs{display:flex;gap:6px}
+.tabs button{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--ink);font:600 15px Figtree,"Segoe UI",sans-serif;cursor:pointer}
+.tabs button:not([aria-pressed=true]):hover{background:#ffffff14}.tabs [aria-pressed=true]{background:var(--aqua);border-color:var(--aqua);color:#04211f}
+.api code{font:14px/1.6 var(--mono);overflow-wrap:anywhere}
+#req{color:var(--aqua)}#res{color:var(--sand)}
+.api small{grid-column:1/-1;font-size:13px;color:var(--soft)}
+
+.win,.poolglow,.tag{opacity:.12;transition:opacity .7s}
+.tag{opacity:0}
+.s1 .win,.s2 .win,.s3 .win{opacity:1}.s2 .t2,.s3 .t3,.s3 .poolglow{opacity:1}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite alternate}.sway.b{animation-duration:9s;animation-direction:alternate-reverse}
+.rip{animation:rip 5s ease-in-out infinite alternate}.star{animation:tw 4s ease-in-out infinite alternate}.star.b{animation-delay:-2s}
+@keyframes sway{from{rotate:-1.6deg}to{rotate:1.8deg}}@keyframes rip{from{translate:-14px}to{translate:16px}}@keyframes tw{to{opacity:.35}}
+
+/* projects */
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{position:relative;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:26px;background:radial-gradient(420px circle at var(--x,50%) var(--y,-60%),#1c5560,transparent 70%),var(--card);padding:28px;transition:border-color .3s}
+.card:hover{border-color:#3f8088}
+.card p{margin-top:10px}.card .soft{font-size:15px}
+.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px clamp(24px,5vw,72px);align-items:center;padding:clamp(24px,4vw,48px)}
+.big h3{font-size:clamp(28px,3.4vw,42px)}
+.big li{padding:12px 0;border-top:1px solid var(--line)}.big ul{margin-top:22px}
+.half{grid-column:span 2}
+.half svg{display:block;width:100%;height:170px;margin-bottom:22px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1.1fr) 40px minmax(0,1fr);align-items:center;font:600 15px/1.35 Figtree,"Segoe UI",sans-serif;text-align:center}
+.flow div{display:grid;gap:12px}
+.flow span{padding:16px 8px;border-radius:14px;border:1px solid #2f6b75;background:#0f353d}
+.flow .core{padding:38px 10px;background:var(--coral);color:#2b0a02;font:600 21px/1.2 var(--disp)}
+.flow i{height:3px;background:repeating-linear-gradient(90deg,var(--aqua) 0 7px,transparent 7px 14px);background-size:14px;animation:dash 1s linear infinite}
+@keyframes dash{to{background-position:14px 0}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,56px)}
+.skills>div:last-child{grid-column:1/-1}
+.skills h3{font-size:20px;color:var(--aqua);margin-bottom:14px}
+.skills ul{display:flex;flex-wrap:wrap;gap:8px}
+.skills li{padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:15px;transition:background .2s,color .2s}
+.skills li:hover{background:var(--aqua);color:#04211f}
+
+/* experience */
+.time{position:relative;padding-left:36px}
+.time::before,.time::after{content:"";position:absolute;left:7px;top:8px;bottom:0;width:3px;border-radius:3px;background:var(--line)}
+.time::after{background:linear-gradient(var(--coral),var(--sand));transform-origin:top}
+.time>li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:4px 32px;padding-bottom:44px}
+.time>li::before{content:"";position:absolute;z-index:1;left:-36px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:4px solid var(--coral)}
+.time ul{margin-top:12px;list-style:disc;padding-left:20px}.time ul li{margin-bottom:6px;max-width:66ch}
+
+.edu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.edu .card{padding:24px}.edu h3{font-size:20px}
+
+footer{margin-top:clamp(72px,10vw,140px);background:var(--coral);color:#2b0a02;padding:clamp(48px,8vw,104px) max(4vw,16px)}
+footer>*{max-width:1280px;margin-inline:auto}
+footer h2{font-size:clamp(48px,10vw,132px);letter-spacing:-.045em;margin-bottom:24px}
+.mail{font:600 clamp(20px,3.4vw,38px)/1.4 var(--disp);overflow-wrap:anywhere}
+.mail a{text-underline-offset:6px;text-decoration-thickness:2px}
+footer .btn{background:#2b0a02;border-color:#2b0a02;color:#fff}footer .btn:hover{background:#4a1a0d}
+footer .btn.alt{background:none;border-color:#2b0a02;color:#2b0a02}footer .btn.alt:hover{background:#2b0a021f}
+footer :focus-visible{outline-color:#2b0a02}
+
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+.card,.skills>div,.time>li,h2{animation:up both linear;animation-timeline:view();animation-range:entry 0% entry 70%}
+.time::after{animation:grow both linear;animation-timeline:view();animation-range:cover 20% cover 75%}
+}}
+@keyframes up{from{opacity:.25;transform:translateY(38px)}}@keyframes grow{from{scale:1 0}}
+@media(max-width:1000px){.api{grid-template-columns:minmax(0,1fr)}.skills,.edu{grid-template-columns:repeat(2,minmax(0,1fr))}.big{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1100px),(max-aspect-ratio:5/4){
+.hero{min-height:0;padding-top:96px}.hero>svg{position:static;order:1;width:100vw;margin-inline:calc(-1*max(4vw,16px));height:clamp(330px,56vw,680px)}.hero .api{order:2;margin-top:-56px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:700px){
+nav a{padding:0 13px;font-size:14px}
+.bento,.skills,.edu,.time>li{grid-template-columns:minmax(0,1fr)}.half{grid-column:auto}.card{padding:22px}
+.flow{grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr) 18px minmax(0,1fr);font-size:13px}.flow .core{font-size:17px;padding-inline:6px}.flow span{padding-inline:4px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="top">
-<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-<div class="hero">
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Work</a><a href="#contact">Contact</a></nav>
+<header class="hero s1" id="hero">
+<svg viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A modern villa at night beside a pool, with palm trees and a full moon">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#04181d"/><stop offset=".55" stop-color="#0b3f4a"/><stop offset="1" stop-color="#2c7a7c"/></linearGradient>
+<linearGradient id="lit" x2="1" y2="1"><stop stop-color="#fff0c2"/><stop offset="1" stop-color="#ffb35c"/></linearGradient>
+<linearGradient id="wat" x2="0" y2="1"><stop stop-color="#1b8f96"/><stop offset="1" stop-color="#0a4f5c"/></linearGradient>
+<linearGradient id="glo" x2="0" y2="1"><stop stop-color="#8ff5e6"/><stop offset="1" stop-color="#25b3b3"/></linearGradient>
+<g id="palm"><path d="M-9 0Q6-120-5-232L8-232Q24-118 12 0Z" fill="#0a2a30"/><g fill="#07343a"><path d="M0-232Q-70-288-132-214Q-62-250 0-232"/><path d="M0-232Q-82-240-104-146Q-62-214 0-232"/><path d="M0-232Q-38-320-104-304Q-38-286 0-232"/></g><g fill="#0d4a50"><path d="M0-232Q70-288 132-214Q62-250 0-232"/><path d="M0-232Q82-240 104-146Q62-214 0-232"/><path d="M0-232Q36-322 102-306Q38-286 0-232"/></g></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1440v800H0z"/>
+<g fill="#fff"><g class="star"><circle cx="130" cy="96" r="2"/><circle cx="640" cy="70" r="2.4"/><circle cx="905" cy="150" r="2"/><circle cx="1370" cy="190" r="2.4"/><circle cx="740" cy="230" r="1.8"/></g><g class="star b"><circle cx="420" cy="50" r="1.8"/><circle cx="790" cy="110" r="1.8"/><circle cx="1040" cy="60" r="2.4"/><circle cx="1300" cy="70" r="2"/><circle cx="560" cy="180" r="2"/></g></g>
+<circle cx="1180" cy="160" r="62" fill="#fff3d3"/><circle cx="1160" cy="146" r="11" fill="#eedcb2"/><circle cx="1202" cy="178" r="16" fill="#eedcb2"/>
+<path d="M0 520Q220 400 470 470T940 420T1440 470V800H0Z" fill="#13535c"/>
+<path d="M0 570Q300 490 620 540T1440 510V800H0Z" fill="#0c3d46"/>
+<g transform="translate(1390 566) scale(1.25)"><g class="sway"><use href="#palm"/></g></g>
+<path d="M0 566H1440V800H0Z" fill="#092e36"/>
+<path d="M790 372H1130V570H790Z" fill="#dfe9e4"/><path d="M1050 372H1130V570H1050Z" fill="#9db9b6"/>
+<path d="M930 252H1270V392H930Z" fill="#f3f7f2"/><path d="M1186 252H1270V392H1186Z" fill="#a9c3bf"/>
+<path d="M908 234H1292V254H908Z" fill="#062027"/><path d="M766 356H930V376H766ZM930 386H1324V406H930Z" fill="#062027"/>
+<path d="M1130 406H1290V570H1130Z" fill="#8d4a3a"/><path d="M1290 406H1306V570H1290Z" fill="#dfe9e4"/>
+<g fill="#123c45"><path d="M956 278H1162V384H956ZM816 404H1034V570H816ZM1156 440H1262V570H1156Z"/></g>
+<g class="win" fill="url(#lit)"><path d="M956 278H1162V384H956ZM816 404H1034V570H816ZM1156 440H1262V570H1156Z"/><path d="M816 570H1034L1064 606H786ZM1156 570H1262L1290 606H1146Z" opacity=".22"/></g>
+<path d="M1022 278h6v106h-6zM1092 278h6v106h-6zM886 404h6v166h-6zM960 404h6v166h-6zM1206 440h6v130h-6z" fill="#062027"/>
+<path d="M690 616H1300L1372 700H610Z" fill="#cfe0dc"/><path d="M706 626H1286L1342 690H642Z" fill="url(#wat)"/><path class="poolglow" d="M706 626H1286L1342 690H642Z" fill="url(#glo)"/>
+<g class="rip" fill="none" stroke="#d9fbf6" stroke-width="4" stroke-linecap="round" opacity=".7"><path d="M770 650q30-9 60 0t60 0M1000 670q30-9 60 0t60 0M1150 645q24-8 48 0"/></g>
+<g transform="translate(724 620) scale(1.05)"><g class="sway b"><use href="#palm"/></g></g>
+<g class="tag t2" font-family="Outfit,Segoe UI,sans-serif" font-weight="600"><rect x="842" y="296" width="212" height="58" rx="29" fill="#6fe3d6"/><text x="948" y="333" font-size="24" text-anchor="middle" fill="#04211f">£840, 3 nights</text></g>
+<g class="tag t3" font-family="Outfit,Segoe UI,sans-serif" font-weight="600"><rect x="862" y="296" width="172" height="58" rx="29" fill="#ff7d61"/><text x="948" y="333" font-size="24" text-anchor="middle" fill="#2b0a02">Confirmed</text></g>
+</svg>
 <div>
-<h1>Manisha Akar</h1>
+<h1>Manisha<br>Akar</h1>
 <p class="role">Senior .NET Developer, Jaipur, India</p>
-<p>I build the REST APIs and web applications behind travel booking: hotel and villa search, availability, pricing and supplier integration. I have 7+ years of experience on the Microsoft stack, with C#, ASP.NET Core, Azure and SQL Server.</p>
+<p class="intro">I build the REST APIs and web applications behind hotel and villa booking. 7+ years on the Microsoft stack: C#, ASP.NET Core, Azure and SQL Server.</p>
 <div class="acts"><a class="btn" href="#projects">See projects</a><a class="btn alt" href="#contact">Get in touch</a></div>
 </div>
-<figure>
-<svg viewBox="0 0 640 400" role="img" aria-label="A holiday villa with a pool and palm trees at sunset">
-<defs>
-<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff9a76"/><stop offset="1" stop-color="#ffe0a8"/></linearGradient>
-<linearGradient id="water" x2="0" y2="1"><stop stop-color="#5fd0cb"/><stop offset="1" stop-color="#138f98"/></linearGradient>
-<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#ffe9b5"/><stop offset="1" stop-color="#ffbd6b"/></linearGradient>
-<g id="palm"><path d="M-7 0Q4-90-4-172L6-172Q18-88 9 0Z" fill="#7a3f2c"/><g fill="#0b5a5c"><path d="M0-172Q-52-214-98-160Q-46-186 0-172"/><path d="M0-172Q-60-178-78-108Q-46-160 0-172"/><path d="M0-172Q-28-238-78-226Q-28-212 0-172"/></g><g fill="#127a76"><path d="M0-172Q52-214 98-160Q46-186 0-172"/><path d="M0-172Q60-178 78-108Q46-160 0-172"/><path d="M0-172Q26-240 76-228Q28-212 0-172"/></g></g>
-</defs>
-<path fill="url(#sky)" d="M0 0h640v400H0z"/>
-<circle cx="118" cy="150" r="52" fill="#fff3cf"/>
-<path d="M0 236Q90 176 190 222T400 200T640 214V320H0Z" fill="#e98a72"/>
-<path d="M0 268Q120 226 260 258T640 244V330H0Z" fill="#c26a5f"/>
-<use href="#palm" transform="translate(592 306) scale(1.12)"/>
-<path d="M0 300H640V400H0Z" fill="#f6dcae"/>
-<!-- villa -->
-<path d="M196 176H436V304H196Z" fill="#fffaf0"/><path d="M380 176H436V304H380Z" fill="#ecd3b7"/>
-<path d="M300 98H520V190H300Z" fill="#fff"/><path d="M462 98H520V190H462Z" fill="#ecd3b7"/>
-<path d="M286 86H534V100H286Z" fill="#07414e"/><path d="M180 166H300V180H180ZM300 184H556V198H300Z" fill="#07414e"/>
-<path d="M436 198H540V304H436Z" fill="#b9705a"/><path d="M536 198H548V304H536Z" fill="#fffaf0"/>
-<path d="M318 116H446V184H318Z" fill="url(#glass)"/><path d="M359 116h4v68h-4zM401 116h4v68h-4z" fill="#07414e"/>
-<path d="M214 200H364V304H214Z" fill="url(#glass)"/><path d="M262 200h4v104h-4zM312 200h4v104h-4z" fill="#07414e"/>
-<path d="M452 222H518V304H452Z" fill="url(#glass)"/><path d="M483 222h4v82h-4z" fill="#07414e"/>
-<path d="M300 198H436V210H300Z" fill="#c9a88c"/>
-<!-- pool -->
-<path d="M96 326H506L560 384H40Z" fill="#fffaf0"/><path d="M110 334H498L536 376H66Z" fill="url(#water)"/>
-<path d="M150 350q22-7 44 0t44 0M300 362q22-7 44 0t44 0M390 345q18-6 36 0" fill="none" stroke="#d9fbf6" stroke-width="3" stroke-linecap="round"/>
-<path d="M232 334H350L344 344H226Z" fill="#ffd58f" opacity=".7"/>
-<use href="#palm" transform="translate(62 330) scale(1.05)"/>
-</svg>
-<div class="layer"><b>Web apps</b><span>For management, agents and suppliers</span></div>
-<div class="layer"><b>REST APIs</b><span>Search, availability, pricing, booking</span></div>
-<div class="layer"><b>Data</b><span>SQL Server and third-party supplier feeds</span></div>
-</figure>
+<div class="api">
+<div class="tabs" role="group" aria-label="Try a booking API call"><button type="button" id="b1" aria-pressed="true">Search</button><button type="button" id="b2" aria-pressed="false">Price</button><button type="button" id="b3" aria-pressed="false">Book</button></div>
+<code id="req">GET /villas?guests=6&amp;pool=true</code>
+<code id="res" aria-live="polite">200 OK { "available": 1, "bedrooms": 3 }</code>
+<small>Try the three steps of a booking. Sample data, made for this page.</small>
 </div>
 </header>
+
 <main>
-<section class="band lead" id="projects">
+<section id="projects">
 <h2>Projects</h2>
-<div class="grid">
+<div class="bento">
+<article class="card big">
 <div><h3>Travel booking platform and API rebuild</h3>
 <p>A holiday and tour-operator platform for a UK-based client, serving customers in the UK and USA.</p>
-<p class="tech soft">.NET Core, C#, ASP.NET Web API, ASP.NET MVC, Blazor, Entity Framework Core, LINQ, SQL Server, REST, JSON, Swagger</p></div>
-<ul>
-<li>Built REST APIs for hotel and villa search and booking, covering search filters, availability, pricing and the booking flow.</li>
-<li>Rebuilt platform features for property information, amendments, cancellations, maps, images and cancellation policies.</li>
-<li>Supported management, agent and supplier workflows with third-party API integration.</li>
-</ul>
-</div>
-<div class="more">
-<div><h3>Home décor e-commerce site</h3><p>An online store for home décor and lifestyle products, with categories, new arrivals, sale items and customer engagement features.</p><p class="tech soft">ASP.NET, C#, MVC</p></div>
-<div><h3>Construction contractor management</h3><p>An application for managing contractors and construction project workflows.</p><p class="tech soft">ASP.NET, C#, MVC</p></div>
-<div><h3>Inventory management system</h3><p>A web application for tracking inventory levels, stock movements and related processes.</p><p class="tech soft">ASP.NET, .NET Core, C#, MVC</p></div>
-<div><h3>Lead management system</h3><p>An in-house application for tracking leads and managing the sales pipeline.</p><p class="tech soft">ASP.NET, .NET Core, C#, MVC</p></div>
-</div>
-</section>
-
-<section class="band" id="skills">
-<h2>Skills</h2>
-<dl class="rows">
-<div><dt>Languages and frameworks</dt><dd>C#, ASP.NET Core, .NET Core, ASP.NET MVC, ASP.NET Web API, Blazor, ASP.NET</dd></div>
-<div><dt>APIs and integration</dt><dd>RESTful APIs, JSON, Swagger/OpenAPI, third-party API integration, supplier integration</dd></div>
-<div><dt>Cloud and DevOps</dt><dd>Microsoft Azure, Azure App Service, Azure Functions, Azure DevOps, Git</dd></div>
-<div><dt>Database</dt><dd>Microsoft SQL Server, T-SQL, stored procedures, functions, triggers, query optimization</dd></div>
-<div><dt>Data access and architecture</dt><dd>Entity Framework Core, Entity Framework, LINQ, repository pattern, service layer, dependency injection</dd></div>
-<div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, jQuery, AJAX</dd></div>
-<div><dt>Engineering practices</dt><dd>Asynchronous programming, exception handling, logging, unit testing, debugging, code review, performance optimization, caching</dd></div>
-</dl>
-</section>
-
-<section class="band" id="experience" style="padding-top:0">
-<h2>Experience</h2>
-<div class="rows">
-<div class="job"><p class="soft">Aug 2022 – Present</p><div><h3>Programmer Analyst / .NET Developer</h3><p>Dotsquares Technology Pvt. Ltd.</p><ul>
-<li>Develop RESTful APIs with ASP.NET Core and Azure for a cloud-based travel and property-search platform.</li>
-<li>Integrate third-party APIs and external suppliers for hotel and villa availability, pricing and booking data.</li>
-<li>Build booking workflows, including amendments, cancellations and cancellation policies.</li>
-<li>Develop and maintain Blazor and ASP.NET applications for management, agent and supplier users.</li>
-<li>Optimize API and SQL Server performance, and resolve production issues.</li></ul></div></div>
-<div class="job"><p class="soft">Aug 2019 – Dec 2020</p><div><h3>.NET Programmer</h3><p>First Web Development Pvt. Ltd.</p><ul>
-<li>Developed and maintained 5+ custom data-centric web applications using ASP.NET, C#, LINQ and SQL Server.</li>
-<li>Built web interface features with JavaScript, jQuery, AJAX, HTML and CSS.</li>
-<li>Delivered client-driven enhancements, defect fixes and performance improvements.</li></ul></div></div>
-<div class="job"><p class="soft">Jul 2016 – Mar 2018</p><div><h3>.NET Programmer</h3><p>First Web Development Pvt. Ltd.</p><ul>
-<li>Built and maintained SQL Server stored procedures, functions, triggers and scheduled jobs.</li>
-<li>Investigated and resolved complex application defects and updated application modules.</li></ul></div></div>
-<div class="job"><p class="soft">Earlier experience</p><div><h3>.NET Programmer</h3><p>Vertex Plus Pvt. Ltd.</p><ul>
-<li>Developed, optimized and maintained applications using ASP.NET, C# and SQL Server.</li></ul></div></div>
-<div class="job"><p class="soft">Jul 2014 – Sep 2015</p><div><h3>.NET Programmer</h3><p>Informatic Computech Pvt. Ltd.</p><ul>
-<li>Implemented and updated application modules using ASP.NET and C#.</li></ul></div></div>
+<ul><li>Built REST APIs for hotel and villa search, availability, pricing and booking.</li><li>Rebuilt property information, amendments, cancellations, maps, images and cancellation policies.</li><li>Supported management, agent and supplier workflows with third-party API integration.</li></ul></div>
+<div><div class="flow" role="img" aria-label="Supplier feeds and SQL Server connect through REST APIs to management, agent and supplier web apps"><div><span>Supplier feeds</span><span>SQL Server</span></div><i></i><span class="core">REST APIs</span><i></i><div><span>Management</span><span>Agents</span><span>Suppliers</span></div></div>
+<p class="soft" style="margin-top:24px">.NET Core, C#, ASP.NET Web API, ASP.NET MVC, Blazor, Entity Framework Core, LINQ, SQL Server, REST, JSON, Swagger</p></div>
+</article>
+<article class="card half">
+<svg viewBox="0 0 480 170" aria-hidden="true"><path d="M0 146H480V170H0Z" fill="#123b44"/><path d="M92 146V62" stroke="#ffd79b" stroke-width="6"/><path d="M58 62L74 18H110L126 62Z" fill="#ffd79b"/><path d="M68 146H116V138H68Z" fill="#ffd79b"/><path d="M176 74Q176 56 194 56H318Q336 56 336 74V108H176Z" fill="#ff7d61"/><path d="M158 92Q158 82 170 82T182 92V112H330V92Q330 82 342 82T354 92V134H158Z" fill="#e2583c"/><path d="M172 134h10v12h-10zM330 134h10v12h-10z" fill="#ffd79b"/><path d="M394 104H436L428 146H402Z" fill="#6fe3d6"/><path d="M415 104Q378 78 388 44Q414 62 415 104Q418 58 446 40Q454 80 415 104" fill="#2ea79e"/></svg>
+<h3>Home décor e-commerce site</h3><p>An online store with product categories, new arrivals, sale items and customer engagement features.</p><p class="soft">ASP.NET, C#, MVC</p></article>
+<article class="card half">
+<svg viewBox="0 0 480 170" aria-hidden="true"><path d="M0 146H480V170H0Z" fill="#123b44"/><path d="M96 146V14H110V146Z" fill="#ffd79b"/><path d="M50 26H350V38H50Z" fill="#ffd79b"/><path d="M50 38h34v24H50z" fill="#ff7d61"/><path d="M290 38V74" stroke="#effaf8" stroke-width="3"/><path d="M262 74h56v20h-56z" fill="#ff7d61"/><path d="M210 106H380V146H210Z" fill="#6fe3d6"/><path d="M228 116h24v18h-24zM268 116h24v18h-24zM308 116h24v18h-24zM346 116h20v30h-20z" fill="#0a262d"/><path d="M400 122H452V146H400Z" fill="#2ea79e"/></svg>
+<h3>Construction contractor management</h3><p>An application for managing contractors and construction project workflows.</p><p class="soft">ASP.NET, C#, MVC</p></article>
+<article class="card half">
+<svg viewBox="0 0 480 170" aria-hidden="true"><path d="M40 78H440V86H40ZM40 154H440V162H40Z" fill="#ffd79b"/><path d="M52 14h8v148h-8zM420 14h8v148h-8z" fill="#d9ab68"/><path d="M78 34h64v44H78zM256 26h72v52h-72zM178 104h78v50h-78z" fill="#ff7d61"/><path d="M152 44h52v34h-52zM340 40h58v38h-58zM78 112h70v42H78zM338 98h60v56h-60z" fill="#6fe3d6"/><path d="M104 34h12v16h-12zM286 26h12v18h-12zM211 104h12v18h-12z" fill="#2b0a02" opacity=".35"/><path d="M172 44h12v12h-12zM363 40h12v14h-12zM107 112h12v14h-12zM362 98h12v18h-12z" fill="#04211f" opacity=".35"/></svg>
+<h3>Inventory management system</h3><p>A web application for tracking inventory levels, stock movements and related processes.</p><p class="soft">ASP.NET, .NET Core, C#, MVC</p></article>
+<article class="card half">
+<svg viewBox="0 0 480 170" aria-hidden="true"><path d="M100 22H380L346 62H134Z" fill="#6fe3d6"/><path d="M142 70H338L306 108H174Z" fill="#ffd79b"/><path d="M182 116H298L274 154H206Z" fill="#ff7d61"/><g fill="#effaf8"><circle cx="70" cy="30" r="9"/><circle cx="40" cy="62" r="7"/><circle cx="412" cy="38" r="8"/><circle cx="442" cy="76" r="6"/><circle cx="92" cy="86" r="6"/></g></svg>
+<h3>Lead management system</h3><p>An in-house application for tracking leads and managing the sales pipeline.</p><p class="soft">ASP.NET, .NET Core, C#, MVC</p></article>
 </div>
 </section>
 
-<section class="band study" id="education"><div class="grid">
-<div><h2>Education</h2>
-<h3>Master of Computer Applications</h3><p class="soft">Rajasthan Technical University, Kota, 2011 – 2014</p>
-<h3>Bachelor of Computer Applications</h3><p class="soft">University of Rajasthan, Jaipur, 2008 – 2011</p></div>
-<div><h2>Courses</h2>
-<h3>Introduction to Generative AI</h3><p class="soft">Simplilearn SkillUp, July 2025</p>
-<h3>Introduction to Prompt Engineering</h3><p class="soft">Simplilearn SkillUp, July 2025</p></div>
+<section id="skills"><h2>Skills</h2><div class="skills" id="sk"></div></section>
+
+<section id="experience"><h2>Experience</h2>
+<ol class="time">
+<li><p class="soft">Aug 2022 – Present</p><div><h3>Programmer Analyst / .NET Developer</h3><p>Dotsquares Technology Pvt. Ltd.</p><ul><li>Develop RESTful APIs with ASP.NET Core and Azure for a cloud-based travel and property-search platform.</li><li>Integrate third-party APIs and external suppliers for availability, pricing and booking data.</li><li>Build booking workflows, including amendments, cancellations and cancellation policies.</li><li>Develop and maintain Blazor and ASP.NET applications for management, agent and supplier users.</li><li>Optimize API and SQL Server performance, and resolve production issues.</li></ul></div></li>
+<li><p class="soft">Aug 2019 – Dec 2020</p><div><h3>.NET Programmer</h3><p>First Web Development Pvt. Ltd.</p><ul><li>Developed and maintained 5+ custom data-centric web applications using ASP.NET, C#, LINQ and SQL Server.</li><li>Built web interface features with JavaScript, jQuery, AJAX, HTML and CSS.</li><li>Delivered client-driven enhancements, defect fixes and performance improvements.</li></ul></div></li>
+<li><p class="soft">Jul 2016 – Mar 2018</p><div><h3>.NET Programmer</h3><p>First Web Development Pvt. Ltd.</p><ul><li>Built and maintained SQL Server stored procedures, functions, triggers and scheduled jobs.</li><li>Investigated and resolved complex application defects and updated application modules.</li></ul></div></li>
+<li><p class="soft">Earlier experience</p><div><h3>.NET Programmer</h3><p>Vertex Plus Pvt. Ltd.</p><ul><li>Developed, optimized and maintained applications using ASP.NET, C# and SQL Server.</li></ul></div></li>
+<li><p class="soft">Jul 2014 – Sep 2015</p><div><h3>.NET Programmer</h3><p>Informatic Computech Pvt. Ltd.</p><ul><li>Implemented and updated application modules using ASP.NET and C#.</li></ul></div></li>
+</ol></section>
+
+<section id="education" style="padding-top:clamp(40px,6vw,72px)"><h2>Education and courses</h2>
+<div class="edu">
+<div class="card"><h3>Master of Computer Applications</h3><p class="soft">Rajasthan Technical University, Kota, 2011 – 2014</p></div>
+<div class="card"><h3>Bachelor of Computer Applications</h3><p class="soft">University of Rajasthan, Jaipur, 2008 – 2011</p></div>
+<div class="card"><h3>Introduction to Generative AI</h3><p class="soft">Simplilearn SkillUp, July 2025</p></div>
+<div class="card"><h3>Introduction to Prompt Engineering</h3><p class="soft">Simplilearn SkillUp, July 2025</p></div>
 </div></section>
 </main>
-<footer class="band end" id="contact">
-<h2>Contact</h2>
-<p>Based in Jaipur, Rajasthan, India. I speak English and Hindi.</p>
+
+<footer id="contact">
+<h2>Let’s talk</h2>
 <p class="mail"><a href="mailto:akarmanisha123@gmail.com">akarmanisha123@gmail.com</a></p>
-<p class="mail" style="margin-top:8px"><a href="tel:+91-8559998382">+91-8559998382</a></p>
+<p class="mail"><a href="tel:+918559998382">+91-8559998382</a></p>
 <div class="acts"><button class="btn" id="copy" type="button">Copy email</button><a class="btn alt" href="https://www.linkedin.com/in/manisha-akar-6512ab116/" target="_blank" rel="noopener">LinkedIn profile</a><span id="said" role="status" style="align-self:center"></span></div>
+<p style="margin-top:36px">Based in Jaipur, Rajasthan, India. I speak English and Hindi.</p>
 </footer>
 <script>
 {
-const said=document.getElementById('said');
-document.getElementById('copy').addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText('akarmanisha123@gmail.com');said.textContent='Email copied'}
-  catch{said.textContent='Could not copy. Please select the address above.'}
+const $=id=>document.getElementById(id);
+const skills={
+ 'Languages and frameworks':['C#','ASP.NET Core','.NET Core','ASP.NET MVC','ASP.NET Web API','Blazor','ASP.NET'],
+ 'APIs and integration':['RESTful APIs','JSON','Swagger/OpenAPI','Third-party APIs','Supplier integration'],
+ 'Cloud and DevOps':['Microsoft Azure','App Service','Azure Functions','Azure DevOps','Git'],
+ 'Database':['SQL Server','T-SQL','Stored procedures','Functions','Triggers','Query optimization'],
+ 'Data access and architecture':['Entity Framework Core','Entity Framework','LINQ','Repository pattern','Service layer','Dependency injection'],
+ 'Frontend':['HTML','CSS','JavaScript','jQuery','AJAX'],
+ 'Engineering practices':['Async programming','Exception handling','Logging','Unit testing','Debugging','Code review','Performance optimization','Caching']};
+$('sk').innerHTML=Object.entries(skills).map(([k,v])=>`<div><h3>${k}</h3><ul>${v.map(s=>`<li>${s}</li>`).join('')}</ul></div>`).join('');
+
+const calls=[
+ ['GET /villas?guests=6&pool=true','200 OK { "available": 1, "bedrooms": 3 }'],
+ ['GET /villas/12/price?nights=3','200 OK { "total": 840, "currency": "GBP" }'],
+ ['POST /bookings { "villa": 12, "nights": 3 }','201 Created { "status": "confirmed" }']];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let timer;
+const run=i=>{
+ clearInterval(timer);
+ [1,2,3].forEach(n=>$('b'+n).setAttribute('aria-pressed',n===i+1));
+ const [q,r]=calls[i];
+ const done=()=>{$('req').textContent=q;$('res').textContent=r;$('hero').className='hero s'+(i+1)};
+ if(calm)return done();
+ let n=0;$('res').textContent='…';
+ timer=setInterval(()=>{$('req').textContent=q.slice(0,n+=2);if(n>=q.length){clearInterval(timer);done()}},22);
+};
+[0,1,2].forEach(i=>$('b'+(i+1)).addEventListener('click',()=>run(i)));
+
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const b=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-b.left+'px');c.style.setProperty('--y',e.clientY-b.top+'px')}));
+
+$('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('akarmanisha123@gmail.com');$('said').textContent='Email copied'}
+ catch{$('said').textContent='Could not copy. Please select the address above.'}
 });
 }
 </script>
